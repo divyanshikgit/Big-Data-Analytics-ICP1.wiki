@@ -32,6 +32,10 @@ To determine the number of B and M given in the data set, this can be determined
 Below is the screen shot of the code and the data analysis that is made:
 Screenshots of Code and Data Analysis:
 
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/1.png)
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/2.png)
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/3.png)
+
 From this we can determine that the number of Benign case in the dataset are 357 and the number of Malign cases are 212 in the given dataset.
 
 ## **Data Analysis Task 2: Visualization**
@@ -44,6 +48,8 @@ From this we can determine that B has more cases than M.
 
 Below is the screen shot of the code and the data analysis that is made:
 Screenshots of Code and Data Analysis:
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/4.png)
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/5.png)
 
 
 ## **Data Analysis Task 3: Using a Scatterplot**
@@ -56,6 +62,9 @@ The second one is between radius_worst and perimeter_worst. From this graph we c
 
 Below is the screen shot of the code and the data analysis that is made:
 Screenshots of Code and Data Analysis:
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/6.png)
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/7.png)
+![](https://github.com/divyanshikgit/Big-Data-Analytics-ICP1/blob/main/Screen%20Shot/8.png)
 
 
 ### **Video Link:**
