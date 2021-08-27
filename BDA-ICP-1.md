@@ -1,10 +1,10 @@
-## **CS 5542 Fall, Big Data Analytics and Application**
+ **CS 5542 Fall, Big Data Analytics and Application**
 
-## **ICP 1**
+ **ICP 1**
 
-## **Name: Divyanshi Kothari**
+ # **Name: Divyanshi Kothari**
 
-## **Student ID: 12574897**
+ **Student ID: 12574897**
 
 **Description:**
 This is the first ICP for Big Data Analytics and Application. Here we are familiarizing with Google Colab, GitHub and performing 3 Data Analysis tasks.
