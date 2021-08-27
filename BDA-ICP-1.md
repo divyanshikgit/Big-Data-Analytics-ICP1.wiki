@@ -1,7 +1,10 @@
-**CS 5542 Fall, Big Data Analytics and Application**
-**ICP 1**
-**Name: Divyanshi Kothari**
-**Student ID: 12574897**
+## **CS 5542 Fall, Big Data Analytics and Application**
+
+## **ICP 1**
+
+## **Name: Divyanshi Kothari**
+
+## **Student ID: 12574897**
 
 **Description:**
 This is the first ICP for Big Data Analytics and Application. Here we are familiarizing with Google Colab, GitHub and performing 3 Data Analysis tasks.
@@ -29,7 +32,7 @@ Screenshots of Code and Data Analysis:
 
 From this we can determine that the number of Benign case in the dataset are 357 and the number of Malign cases are 212 in the given dataset.
 
-**## Data Analysis Task 2: Visualization**
+## **Data Analysis Task 2: Visualization**
 
 Here we have used the Visualization technique to show how we can make the dataset a bit more interesting and easier to understand.
 
@@ -41,7 +44,7 @@ Below is the screen shot of the code and the data analysis that is made:
 Screenshots of Code and Data Analysis:
 
 
-**## Data Analysis Task 3: Using a Scatterplot**
+## **Data Analysis Task 3: Using a Scatterplot**
 
 For the third task I have used Scatterplot function to determine the plot between A. texture and smoothness, B. radius_worst and perimeter_worst data columns and see what relationship do they have in them.
 To use the scatterplot , I have imported Seaborn and used the relplot function to determine the plot.
