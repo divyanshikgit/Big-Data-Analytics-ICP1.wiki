@@ -6,13 +6,15 @@
 
 ###  **Student ID: 12574897**
 
-**Description:**
+### **Description:**
+
 This is the first ICP for Big Data Analytics and Application. Here we are familiarizing with Google Colab, GitHub and performing 3 Data Analysis tasks.
 
-**Objective:**
+### **Objective:**
+
 Perform 3 data analysis tasks on the data. Analysis tasks are the task that give you insight about data. It could be visualization tasks, class distribution in the data, or anything that provides more information about the data. You need to use python to interpret data set, paying particular attention to trends and patterns that could be valuable for diagnostic and predictive analytics efforts.
 
-**Design/ Implementation:**
+### **Design/ Implementation:**
 
 So here we are performing three data analysis task to understand and determine the type of data and what conclusions we can make from it.
 
@@ -56,12 +58,12 @@ Below is the screen shot of the code and the data analysis that is made:
 Screenshots of Code and Data Analysis:
 
 
-**Video Link:**
+### **Video Link:**
 
 The video link for the ICP 1 is as below:
 
 
-**Conclusion:**
+### **Conclusion:**
 
 From this ICP, we have determined how to use various Analysis and Visualization techniques. I have learnt how to use Google Colab and GitHub for the ICPs. 
 Challenges faced initially were on how to use GitHub but now it has been resolved. 
